@@ -12,6 +12,8 @@
 
 Class Number/Date | Topics | Suggested problems | Other information
 | :-: | :- | :- | :- |
+| Class 48: <br> Thu 11-19 | | | Quiz 13 on Secs. 17.3, 18.1, 18.2
+| Class 47: <br> Wed 11-18 | 18.3 Gradient fields, part 1 | 18.3: 1-29 odd
 | Class 46: <br> Mon 11-16 | 18.1 and 18.2: Line integrals | 18.1: 1-29 odd <br> 18.2: 5-29 odd
 | Class 45: <br> Fri 11-13 | 17.3: Vector fields | 17.3: 1-27 odd, 31, 33
 | Class 44: <br> Thu 11-12 | | | Exam 2 on Secs. 14.7 to 17.2
